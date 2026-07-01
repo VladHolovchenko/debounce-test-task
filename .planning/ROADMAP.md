@@ -69,7 +69,16 @@ Plans:
   4. The matched substring inside each visible row is visually highlighted (e.g. wrapped in `<mark>`).
   5. When no users match, the list area shows an empty state like `No users match "foo"`; an × button inside the input clears the query in one click.
 
-**Plans:** TBD
+**Plans:** 2 plans
+Plans:
+**Wave 1**
+
+- [ ] 03-01-PLAN.md — Debounced filter slice: controlled Input + `useDebounce(query, 300)` + pure `filterUsers` helper (case-insensitive across name/username/email) + `ResultCount` above the list (FILT-01, FILT-02, FILT-03, RES-02)
+
+**Wave 2** *(blocked on Wave 1 completion)*
+
+- [ ] 03-02-PLAN.md — Polish slice: clear (×) button inside Input, `<mark>` highlighting of matched substrings via `HighlightedText`, and `No users match "query"` empty-state (UI-02, FILT-04, RES-03)
+
 **UI hint**: yes
 
 ## Progress
