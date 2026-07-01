@@ -28,7 +28,9 @@ Typing feels responsive but the filter/render only runs after the user pauses â€
   2. Running `npm run build` succeeds with zero TypeScript errors.
   3. The page displays a shadcn/ui `Input` component with a placeholder like "Search usersâ€¦" (no behavior yet).
   4. `use-debounce` can be imported in a component without module resolution errors.
-**Plans:** TBD
+**Plans:** 1 plan
+Plans:
+- [ ] 01-01-PLAN.md â€” Scaffold Vite React+TS, initialize shadcn+Tailwind, install use-debounce, and render the placeholder `Search usersâ€¦` Input (walking skeleton)
 
 ### Phase 2: Fetch & render users
 **Goal:** User sees the full list of JSONPlaceholder users on page load, with clear feedback while loading and on failure.
@@ -61,7 +63,7 @@ Typing feels responsive but the filter/render only runs after the user pauses â€
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Scaffold & shadcn setup | 0/0 | Not started | - |
+| 1. Scaffold & shadcn setup | 0/1 | Not started | - |
 | 2. Fetch & render users | 0/0 | Not started | - |
 | 3. Debounced search & polish | 0/0 | Not started | - |
 
