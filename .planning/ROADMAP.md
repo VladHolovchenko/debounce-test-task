@@ -14,7 +14,7 @@ Typing feels responsive but the filter/render only runs after the user pauses �
 
 - [x] **Phase 1: Scaffold & shadcn setup** — React + Vite + TS project boots to a blank shadcn-styled page with an Input placeholder. *(completed 2026-07-01)*
 - [x] **Phase 2: Fetch & render users** — Users load from JSONPlaceholder on mount and render as a list with loading/error/empty states. (completed 2026-07-01)
-- [ ] **Phase 3: Debounced search & polish** — Typing filters the visible list after ~300ms, with result count, match highlight, and clear button.
+- [x] **Phase 3: Debounced search & polish** — Typing filters the visible list after ~300ms, with result count, match highlight, and clear button. (completed 2026-07-01)
 
 ## Phase Details
 
@@ -69,7 +69,7 @@ Plans:
   4. The matched substring inside each visible row is visually highlighted (e.g. wrapped in `<mark>`).
   5. When no users match, the list area shows an empty state like `No users match "foo"`; an × button inside the input clears the query in one click.
 
-**Plans:** 1/2 plans executed
+**Plans:** 2/2 plans complete
 Plans:
 **Wave 1**
 
@@ -77,7 +77,7 @@ Plans:
 
 **Wave 2** *(blocked on Wave 1 completion)*
 
-- [ ] 03-02-PLAN.md — Polish slice: clear (×) button inside Input, `<mark>` highlighting of matched substrings via `HighlightedText`, and `No users match "query"` empty-state (UI-02, FILT-04, RES-03)
+- [x] 03-02-PLAN.md — Polish slice: clear (×) button inside Input, `<mark>` highlighting of matched substrings via `HighlightedText`, and `No users match "query"` empty-state (UI-02, FILT-04, RES-03)
 
 **UI hint**: yes
 
@@ -87,7 +87,7 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Scaffold & shadcn setup | 1/1 | ✓ Complete | 2026-07-01 |
 | 2. Fetch & render users | 1/1 | Complete   | 2026-07-01 |
-| 3. Debounced search & polish | 1/2 | In Progress|  |
+| 3. Debounced search & polish | 2/2 | Complete   | 2026-07-01 |
 
 ## Coverage Map
 
