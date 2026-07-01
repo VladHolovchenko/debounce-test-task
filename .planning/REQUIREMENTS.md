@@ -16,16 +16,16 @@ Requirements for the initial (and only) release of this demo. Each maps to a roa
 
 ### Data
 
-- [ ] **DATA-01**: On mount, fetch `https://jsonplaceholder.typicode.com/users` once
-- [ ] **DATA-02**: Users are typed (id, name, username, email, at minimum)
-- [ ] **DATA-03**: Loading state is rendered while the fetch is in flight
-- [ ] **DATA-04**: Fetch failures render an error state with a human-readable message
+- [x] **DATA-01**: On mount, fetch `https://jsonplaceholder.typicode.com/users` once
+- [x] **DATA-02**: Users are typed (id, name, username, email, at minimum)
+- [x] **DATA-03**: Loading state is rendered while the fetch is in flight
+- [x] **DATA-04**: Fetch failures render an error state with a human-readable message
 
 ### Search UI
 
-- [ ] **UI-01**: Search input is a shadcn/ui `Input` component with a placeholder
+- [x] **UI-01**: Search input is a shadcn/ui `Input` component with a placeholder
 - [ ] **UI-02**: Input has a clear-input (×) button that resets the query
-- [ ] **UI-03**: Layout is a centered single-column page — input above, results below
+- [x] **UI-03**: Layout is a centered single-column page — input above, results below
 
 ### Debounce & Filter
 
@@ -36,7 +36,7 @@ Requirements for the initial (and only) release of this demo. Each maps to a roa
 
 ### Results Display
 
-- [ ] **RES-01**: Each matching user is rendered as a row/card showing name, username, and email
+- [x] **RES-01**: Each matching user is rendered as a row/card showing name, username, and email
 - [ ] **RES-02**: Result count is shown above the list (e.g. "3 users match" / "10 users")
 - [ ] **RES-03**: The matched substring inside each result is visually highlighted (e.g. `<mark>`)
 
@@ -70,13 +70,13 @@ Not committed; noted so they don't get re-litigated.
 | SETUP-02 | Phase 1 | ✓ Validated |
 | SETUP-03 | Phase 1 | ✓ Validated |
 | SETUP-04 | Phase 1 | ✓ Validated |
-| DATA-01 | Phase 2 | Pending |
-| DATA-02 | Phase 2 | Pending |
-| DATA-03 | Phase 2 | Pending |
-| DATA-04 | Phase 2 | Pending |
-| UI-01 | Phase 2 | Pending |
-| UI-03 | Phase 2 | Pending |
-| RES-01 | Phase 2 | Pending |
+| DATA-01 | Phase 2 | Complete |
+| DATA-02 | Phase 2 | Complete |
+| DATA-03 | Phase 2 | Complete |
+| DATA-04 | Phase 2 | Complete |
+| UI-01 | Phase 2 | Complete |
+| UI-03 | Phase 2 | Complete |
+| RES-01 | Phase 2 | Complete |
 | UI-02 | Phase 3 | Pending |
 | FILT-01 | Phase 3 | Pending |
 | FILT-02 | Phase 3 | Pending |
@@ -86,6 +86,7 @@ Not committed; noted so they don't get re-litigated.
 | RES-03 | Phase 3 | Pending |
 
 **Coverage:**
+
 - v1 requirements: 18 total
 - Mapped to phases: 18 ✓
 - Unmapped: 0
