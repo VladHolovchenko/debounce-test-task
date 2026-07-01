@@ -12,7 +12,7 @@ Typing feels responsive but the filter/render only runs after the user pauses �
 
 ## Phases
 
-- [ ] **Phase 1: Scaffold & shadcn setup** — React + Vite + TS project boots to a blank shadcn-styled page with an Input placeholder.
+- [x] **Phase 1: Scaffold & shadcn setup** — React + Vite + TS project boots to a blank shadcn-styled page with an Input placeholder. *(completed 2026-07-01)*
 - [ ] **Phase 2: Fetch & render users** — Users load from JSONPlaceholder on mount and render as a list with loading/error/empty states.
 - [ ] **Phase 3: Debounced search & polish** — Typing filters the visible list after ~300ms, with result count, match highlight, and clear button.
 
@@ -30,7 +30,7 @@ Typing feels responsive but the filter/render only runs after the user pauses �
   4. `use-debounce` can be imported in a component without module resolution errors.
 **Plans:** 1 plan
 Plans:
-- [ ] 01-01-PLAN.md — Scaffold Vite React+TS, initialize shadcn+Tailwind, install use-debounce, and render the placeholder `Search users…` Input (walking skeleton)
+- [x] 01-01-PLAN.md — Scaffold Vite React+TS, initialize shadcn+Tailwind, install use-debounce, and render the placeholder `Search users…` Input (walking skeleton) *(completed 2026-07-01)*
 
 ### Phase 2: Fetch & render users
 **Goal:** User sees the full list of JSONPlaceholder users on page load, with clear feedback while loading and on failure.
@@ -63,7 +63,7 @@ Plans:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Scaffold & shadcn setup | 0/1 | Not started | - |
+| 1. Scaffold & shadcn setup | 1/1 | ✓ Complete | 2026-07-01 |
 | 2. Fetch & render users | 0/0 | Not started | - |
 | 3. Debounced search & polish | 0/0 | Not started | - |
 

@@ -9,10 +9,10 @@ Requirements for the initial (and only) release of this demo. Each maps to a roa
 
 ### Setup
 
-- [ ] **SETUP-01**: Project scaffolded with Vite React + TypeScript template
-- [ ] **SETUP-02**: shadcn/ui initialized (Tailwind, `components.json`, path aliases) with the Input component installed
-- [ ] **SETUP-03**: `use-debounce` installed and importable
-- [ ] **SETUP-04**: `npm run dev` starts a working blank page; `npm run build` succeeds with no type errors
+- [x] **SETUP-01**: Project scaffolded with Vite React + TypeScript template *(Phase 1 — validated 2026-07-01)*
+- [x] **SETUP-02**: shadcn/ui initialized (Tailwind, `components.json`, path aliases) with the Input component installed *(Phase 1 — validated 2026-07-01)*
+- [x] **SETUP-03**: `use-debounce` installed and importable *(Phase 1 — validated 2026-07-01)*
+- [x] **SETUP-04**: `npm run dev` starts a working blank page; `npm run build` succeeds with no type errors *(Phase 1 — validated 2026-07-01)*
 
 ### Data
 
@@ -66,10 +66,10 @@ Not committed; noted so they don't get re-litigated.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| SETUP-01 | Phase 1 | Pending |
-| SETUP-02 | Phase 1 | Pending |
-| SETUP-03 | Phase 1 | Pending |
-| SETUP-04 | Phase 1 | Pending |
+| SETUP-01 | Phase 1 | ✓ Validated |
+| SETUP-02 | Phase 1 | ✓ Validated |
+| SETUP-03 | Phase 1 | ✓ Validated |
+| SETUP-04 | Phase 1 | ✓ Validated |
 | DATA-01 | Phase 2 | Pending |
 | DATA-02 | Phase 2 | Pending |
 | DATA-03 | Phase 2 | Pending |
