@@ -64,21 +64,32 @@ Not committed; noted so they don't get re-litigated.
 
 ## Traceability
 
-Populated during roadmap creation by `gsd-roadmapper`.
-
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| SETUP-01..04 | TBD | Pending |
-| DATA-01..04 | TBD | Pending |
-| UI-01..03 | TBD | Pending |
-| FILT-01..04 | TBD | Pending |
-| RES-01..03 | TBD | Pending |
+| SETUP-01 | Phase 1 | Pending |
+| SETUP-02 | Phase 1 | Pending |
+| SETUP-03 | Phase 1 | Pending |
+| SETUP-04 | Phase 1 | Pending |
+| DATA-01 | Phase 2 | Pending |
+| DATA-02 | Phase 2 | Pending |
+| DATA-03 | Phase 2 | Pending |
+| DATA-04 | Phase 2 | Pending |
+| UI-01 | Phase 2 | Pending |
+| UI-03 | Phase 2 | Pending |
+| RES-01 | Phase 2 | Pending |
+| UI-02 | Phase 3 | Pending |
+| FILT-01 | Phase 3 | Pending |
+| FILT-02 | Phase 3 | Pending |
+| FILT-03 | Phase 3 | Pending |
+| FILT-04 | Phase 3 | Pending |
+| RES-02 | Phase 3 | Pending |
+| RES-03 | Phase 3 | Pending |
 
 **Coverage:**
 - v1 requirements: 18 total
-- Mapped to phases: 0 (pending roadmap)
-- Unmapped: 18 ⚠️
+- Mapped to phases: 18 ✓
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-07-01*
-*Last updated: 2026-07-01 after initial definition*
+*Last updated: 2026-07-01 after roadmap creation (traceability populated)*
