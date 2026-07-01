@@ -87,7 +87,7 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Scaffold & shadcn setup | 1/1 | ✓ Complete | 2026-07-01 |
 | 2. Fetch & render users | 1/1 | Complete   | 2026-07-01 |
-| 3. Debounced search & polish | 2/2 | Complete   | 2026-07-01 |
+| 3. Debounced search & polish | 2/2 | Complete    | 2026-07-01 |
 
 ## Coverage Map
 
