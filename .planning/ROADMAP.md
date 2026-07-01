@@ -69,11 +69,11 @@ Plans:
   4. The matched substring inside each visible row is visually highlighted (e.g. wrapped in `<mark>`).
   5. When no users match, the list area shows an empty state like `No users match "foo"`; an × button inside the input clears the query in one click.
 
-**Plans:** 2 plans
+**Plans:** 1/2 plans executed
 Plans:
 **Wave 1**
 
-- [ ] 03-01-PLAN.md — Debounced filter slice: controlled Input + `useDebounce(query, 300)` + pure `filterUsers` helper (case-insensitive across name/username/email) + `ResultCount` above the list (FILT-01, FILT-02, FILT-03, RES-02)
+- [x] 03-01-PLAN.md — Debounced filter slice: controlled Input + `useDebounce(query, 300)` + pure `filterUsers` helper (case-insensitive across name/username/email) + `ResultCount` above the list (FILT-01, FILT-02, FILT-03, RES-02)
 
 **Wave 2** *(blocked on Wave 1 completion)*
 
@@ -87,7 +87,7 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Scaffold & shadcn setup | 1/1 | ✓ Complete | 2026-07-01 |
 | 2. Fetch & render users | 1/1 | Complete   | 2026-07-01 |
-| 3. Debounced search & polish | 0/0 | Not started | - |
+| 3. Debounced search & polish | 1/2 | In Progress|  |
 
 ## Coverage Map
 
